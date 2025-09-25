@@ -1,0 +1,22 @@
+export const odishaCities = [
+  { name: "Bhubaneswar", lat: 20.2961, lng: 85.8245, district: "Khordha" },
+  { name: "Cuttack", lat: 20.4625, lng: 85.8828, district: "Cuttack" },
+  { name: "Puri", lat: 19.8135, lng: 85.8312, district: "Puri" },
+  { name: "Berhampur", lat: 19.3149, lng: 84.7941, district: "Ganjam" },
+  { name: "Sambalpur", lat: 21.4669, lng: 83.9812, district: "Sambalpur" },
+  { name: "Rourkela", lat: 22.2604, lng: 84.8536, district: "Sundargarh" },
+  { name: "Balasore", lat: 21.4942, lng: 86.9336, district: "Balasore" },
+  { name: "Baripada", lat: 21.9347, lng: 86.7336, district: "Mayurbhanj" },
+  { name: "Jharsuguda", lat: 21.8558, lng: 84.0058, district: "Jharsuguda" },
+  { name: "Jeypore", lat: 18.8557, lng: 82.5729, district: "Koraput" },
+  { name: "Rayagada", lat: 19.1709, lng: 83.4132, district: "Rayagada" },
+  { name: "Kendrapara", lat: 20.5006, lng: 86.4228, district: "Kendrapara" },
+  { name: "Dhenkanal", lat: 20.6593, lng: 85.5955, district: "Dhenkanal" },
+  { name: "Angul", lat: 20.8400, lng: 85.1018, district: "Angul" },
+  { name: "Barbil", lat: 22.1167, lng: 85.3833, district: "Keonjhar" },
+  { name: "Sundargarh", lat: 22.1167, lng: 84.0333, district: "Sundargarh" },
+  { name: "Phulbani", lat: 20.4781, lng: 84.2353, district: "Kandhamal" },
+  { name: "Bolangir", lat: 20.7081, lng: 83.4519, district: "Bolangir" },
+  { name: "Nabarangpur", lat: 19.2307, lng: 82.5483, district: "Nabarangpur" },
+  { name: "Malkangiri", lat: 18.3479, lng: 81.8776, district: "Malkangiri" }
+];
